@@ -92,7 +92,7 @@
     "rimraf": "6.1.5",
     "rollup": "4.71.0",
     "typescript": "5.9.3",
-    "vite": "8.4.3",
+    "vite": "8.4.4",
     "vitest": "^5.1.2"
   },
   "packageManager": "pnpm@9.1.0",
